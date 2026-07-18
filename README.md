@@ -125,8 +125,6 @@ The objective of this project is to encourage environmentally responsible living
 ## 👨‍💻 Author
 
 **BALA SURYA S**
-
 Computer Science and Engineering Student
-
 Interested in Full Stack Development, Artificial Intelligence, Machine Learning, and Sustainable Technology.
 
