@@ -130,8 +130,3 @@ Computer Science and Engineering Student
 
 Interested in Full Stack Development, Artificial Intelligence, Machine Learning, and Sustainable Technology.
 
----
-
-## ⭐ Support
-
-If you found this project useful, consider giving it a **⭐ Star** on GitHub.
