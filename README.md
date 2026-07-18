@@ -124,7 +124,7 @@ The objective of this project is to encourage environmentally responsible living
 
 ## 👨‍💻 Author
 
-**Balasurya S**
+**BALA SURYA S**
 
 Computer Science and Engineering Student
 
